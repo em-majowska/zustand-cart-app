@@ -17,8 +17,7 @@ function App() {
   }, [theme]);
 
   return (
-    <div
-      className={` bg-white text-black dark:bg-amber-950 dark:text-white ${theme === "light" ? "white" : "dark"}`}>
+    <div className={"bg-white text-black dark:bg-amber-950 dark:text-white"}>
       <Header />
       <List />
     </div>
