@@ -6,7 +6,7 @@ import { immer } from "zustand/middleware/immer";
 import { cartSlice, type TCartSlice } from "../slices/cartSlice";
 import { themeSlice, type TThemeSlice } from "../slices/themeSlice";
 
-type TStore = TCartSlice & TThemeSlice;
+export type TStore = TCartSlice & TThemeSlice;
 // type TStore = {
 //   products: TProduct[];
 //   isLoading: boolean;

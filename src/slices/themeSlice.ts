@@ -1,6 +1,6 @@
 import type { StateCreator } from "zustand";
 import type { TTheme } from "../types";
-import type { TCartSlice } from "./cartSlice";
+import type { TStore } from "../zustand/store";
 
 export type TThemeSlice = {
   theme: TTheme;
@@ -8,7 +8,7 @@ export type TThemeSlice = {
 };
 
 export const themeSlice: StateCreator<
-  TCartSlice & TThemeSlice,
+  TStore,
   [["zustand/immer", never], never],
   [],
   TThemeSlice

@@ -13,9 +13,13 @@ const Product = ({ product }: TProps) => {
     <div className="flex justify-between p-3">
       <span>{product.title}</span>
       <span className="flex gap-3">
-        <button onClick={() => removeProduct(product)}>-</button>
+        <button
+          onClick={() => removeProduct(product.id)}
+          disabled={product.quantity < 1}>
+          -
+        </button>
         <span>{product.quantity}</span>
-        <button onClick={() => addProduct(product)}>+</button>
+        <button onClick={() => addProduct(product.id)}>+</button>
       </span>
     </div>
   );
